@@ -1,4 +1,4 @@
-# İŞKUR Timesheet System (Puantaj Sistemi)
+# İŞKUR Timesheet System (Puantaj Sistemi) · Version 1
 
 A web-based timesheet system for university students working part-time under Türkiye's İŞKUR youth employment program. Built with **Google Apps Script** on top of **Google Sheets**, designed for **50 university units and 515 student workers**.
 
@@ -12,7 +12,9 @@ Every month, each unit (faculty, library, IT department and so on) has to report
 
 I was working in the office as a part-time student myself, so I proposed and built a replacement on my own initiative: something every unit could use from a browser, that enforced the program rules automatically, and that kept the office's master spreadsheet as the single source of truth.
 
-The system was later developed further together with the university's Digital Transformation team and became part of the university's official campus site.
+## Version 1 and what came next
+
+This repository is **Version 1**, the Google Apps Script system I designed and built. The university's Digital Transformation team later took this system as the basis for the official web version on the university's campus site (BANÜ Kampüs), moving it from Apps Script to a full web application. That web version was built by the team, not by me; this repo covers only my Version 1.
 
 ## Features
 
@@ -87,7 +89,7 @@ I used AI coding assistants while writing the code; the problem analysis, workfl
 
 Üniversitede İŞKUR kapsamında kısmi zamanlı çalışan öğrencilerin aylık puantajını birimlerin web üzerinden girmesini sağlayan sistem. Google Apps Script + Google E-Tablolar ile yazıldı; 50 birim ve 515 öğrenci için tasarlandı.
 
-Önceki sistem bırakılınca süreç elle yürümeye başlıyordu; ofiste kısmi zamanlı öğrenci olarak çalışırken kendi girişimimle bu sistemi geliştirdim. Sistem daha sonra üniversitenin Dijital Dönüşüm ekibiyle birlikte geliştirilerek resmi kampüs sitesinin parçası oldu.
+Önceki sistem bırakılınca süreç elle yürümeye başlıyordu; ofiste kısmi zamanlı öğrenci olarak çalışırken kendi girişimimle bu sistemi geliştirdim. Bu repo sistemin **1. sürümüdür** (Apps Script). Üniversitenin Dijital Dönüşüm ekibi daha sonra bu sistemi temel alarak BANÜ Kampüs sitesindeki resmi web sürümünü geliştirdi. Web sürümünü ekip yazdı; bu repo yalnızca benim geliştirdiğim 1. sürümü içerir.
 
 Öne çıkanlar: birim bazlı giriş, haftalık gün/saat sınırı kontrolleri, tatil ve sözleşme tarihi kontrolü, ay kilitleme, değişiklik kaydı (log), SHA-256 ile saklanan şifreler, 5 hatalı denemede 15 dakika kilit, LockService ile eşzamanlı kayıt güvenliği.
 
