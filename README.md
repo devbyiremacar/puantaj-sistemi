@@ -14,7 +14,7 @@ I was working in the office as a part-time student myself, so I proposed and bui
 
 ## Version 1 and what came next
 
-This repository is **Version 1**, the Google Apps Script system I designed and built. Together with the university's Digital Transformation Office team, which I am a member of, the system was then turned into a web platform and is now in official use on the university's campus site (BANÜ Kampüs). This repo contains Version 1 only.
+This repository is **Version 1**, the Google Apps Script system I designed and built. Through this project I joined the university's Digital Transformation Office team, and together with the team the system was turned into a web platform and is now in official use on the university's campus site (BANÜ Kampüs). This repo contains Version 1 only.
 
 ## Features
 
@@ -89,7 +89,7 @@ I used AI coding assistants while writing the code; the problem analysis, workfl
 
 Üniversitede İŞKUR kapsamında kısmi zamanlı çalışan öğrencilerin aylık puantajını birimlerin web üzerinden girmesini sağlayan sistem. Google Apps Script + Google E-Tablolar ile yazıldı; 50 birim ve 515 öğrenci için tasarlandı.
 
-Önceki sistem bırakılınca süreç elle yürümeye başlıyordu; ofiste kısmi zamanlı öğrenci olarak çalışırken kendi girişimimle bu sistemi geliştirdim. Bu repo sistemin **1. sürümüdür** (Apps Script). Bu sistem, üyesi olduğum Dijital Dönüşüm Ofisi ekibiyle birlikte web platformuna dönüştürülerek BANÜ Kampüs'te resmi olarak kullanılmaktadır. Bu repo yalnızca 1. sürümü içerir.
+Önceki sistem bırakılınca süreç elle yürümeye başlıyordu; ofiste kısmi zamanlı öğrenci olarak çalışırken kendi girişimimle bu sistemi geliştirdim. Bu repo sistemin **1. sürümüdür** (Apps Script). Bu proje sayesinde Dijital Dönüşüm Ofisi ekibine katıldım. Sistem, üyesi olduğum bu ekiple birlikte web platformuna dönüştürülerek BANÜ Kampüs'te resmi olarak kullanılmaktadır. Bu repo yalnızca 1. sürümü içerir.
 
 Öne çıkanlar: birim bazlı giriş, haftalık gün/saat sınırı kontrolleri, tatil ve sözleşme tarihi kontrolü, ay kilitleme, değişiklik kaydı (log), SHA-256 ile saklanan şifreler, 5 hatalı denemede 15 dakika kilit, LockService ile eşzamanlı kayıt güvenliği.
 
